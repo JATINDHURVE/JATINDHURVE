@@ -22,4 +22,16 @@ quantitative research roles in Frankfurt.
 
 #### Tools
 
-Python (pandas, NumPy, statsmodels, arch, scikit-learn) · SQL · R · Bloomberg Terminal (BQNT) · Linux · AWS · REST/WebSocket APIs
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4B6C8C?style=flat)
+![arch](https://img.shields.io/badge/arch-0F766E?style=flat)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Bloomberg Terminal](https://img.shields.io/badge/Bloomberg%20Terminal-000000?style=flat)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+![REST / WebSocket APIs](https://img.shields.io/badge/REST%20/%20WebSocket%20APIs-475569?style=flat)
