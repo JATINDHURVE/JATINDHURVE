@@ -13,12 +13,24 @@ quantitative research roles in Frankfurt.
 
 #### Featured projects
 
-- **[nifty-options-research](https://github.com/JATINDHURVE/nifty-options-research)**: a nine-phase study of whether a tradeable edge exists in Indian index options for a retail account. 15 years of data, real cost measurement, six documented null results.
-- **[nifty-volatility-forecast](https://github.com/JATINDHURVE/nifty-volatility-forecast)**: weekly Nifty 50 volatility forecasts with rolling GJR-GARCH, plus a calibration diagnosis showing the bands were 24% too narrow, and why.
-- **[Indian-market-data-pipeline](https://github.com/JATINDHURVE/Indian-market-data-pipeline)**: resumable historical market-data pipeline for Indian markets on the ICICI Breeze API.
-- **[Portfolio-Optimization-on-Hedge-Fund-Indices](https://github.com/JATINDHURVE/Portfolio-Optimization-on-Hedge-Fund-Indices)**: Random Matrix Theory filtering, Tyler's M-estimator and ensemble ML. Sharpe 1.15 vs 0.68 for standard mean-variance.
-- **[Regime-Identification-using-HMM](https://github.com/JATINDHURVE/Regime-Identification-using-Hidden-Markov-Model-and-Portfolio-optimization)**: market regimes from macro indicators driving dynamic asset allocation (master's thesis).
-- **[GARCH-Forecasted-vs-Historical-Volatility](https://github.com/JATINDHURVE/GARCH-Forecasted-vs-Historical-Volatility-in-Mean-Variance-Optimization)**: GARCH vs historical volatility in mean-variance optimization on 46 S&P 500 stocks. Sharpe 1.36 vs 1.27.
+**Trading research**
+- **[nifty-options-research](https://github.com/JATINDHURVE/nifty-options-research)**: nine-phase search for a retail edge in Nifty options over 15 years of data; six null results, and the methodology that ruled an edge out.
+- **[nifty-volatility-forecast](https://github.com/JATINDHURVE/nifty-volatility-forecast)**: weekly Nifty 50 range from rolling GJR-GARCH; beats India VIX, and a calibration diagnosis shows the bands were 24% too narrow.
+- **[pairs-trading-nse](https://github.com/JATINDHURVE/pairs-trading-nse)**: walk-forward cointegration study on NSE stocks with a bootstrap null; −22.5% net of costs, no selection survives multiple testing.
+
+**Derivatives and tools**
+- **[black76-options-analytics](https://github.com/JATINDHURVE/black76-options-analytics)**: Black-76 implied volatility and Greeks for index option chains, validated on 37M+ rows of 1-minute data.
+- **[india-fno-paper-trading](https://github.com/JATINDHURVE/india-fno-paper-trading)**: paper-trading engine for Indian F&O that fills at the bid/ask and charges what a contract note would.
+- **[fx-dual-currency-deposit-pricer](https://github.com/JATINDHURVE/fx-dual-currency-deposit-pricer)**: EUR-USD dual currency deposit pricing with a volatility smile, solvers, delta hedge and unwind.
+- **[Indian-market-data-pipeline](https://github.com/JATINDHURVE/Indian-market-data-pipeline)**: resumable 1-minute market-data pipeline for Indian spot, futures and options (ICICI Breeze API).
+
+**Portfolio and risk**
+- **[capm-mutual-fund-portfolio-optimization](https://github.com/JATINDHURVE/capm-mutual-fund-portfolio-optimization)**: CAPM vs historical mean-variance on eight Indian equity funds (with Sayali Patil); ₹10 lakh → ₹40.4 lakh, 2019–2025.
+- **[merton-optimal-portfolio-dow-jones](https://github.com/JATINDHURVE/merton-optimal-portfolio-dow-jones)**: Merton's optimal portfolio on the January 2010 Dow; beats buy and hold on 29 of 29 stocks with hindsight, 11 of 29 without.
+- **[market-risk-var-models](https://github.com/JATINDHURVE/market-risk-var-models)**: one-day VaR six ways for a multi-currency portfolio, with binomial, Kupiec and Christoffersen backtests.
+- **[Regime-Identification-using-HMM](https://github.com/JATINDHURVE/Regime-Identification-using-Hidden-Markov-Model-and-Portfolio-optimization)**: macro regimes from a Hidden Markov Model driving dynamic asset allocation (master's thesis).
+- **[Portfolio-Optimization-on-Hedge-Fund-Indices](https://github.com/JATINDHURVE/Portfolio-Optimization-on-Hedge-Fund-Indices)**: Random Matrix Theory filtering, Tyler's M-estimator and ensemble ML; Sharpe 1.15 vs 0.68 for standard mean-variance.
+- **[GARCH-Forecasted-vs-Historical-Volatility](https://github.com/JATINDHURVE/GARCH-Forecasted-vs-Historical-Volatility-in-Mean-Variance-Optimization)**: GARCH vs historical volatility in mean-variance optimization on 46 S&P 500 stocks; Sharpe 1.36 vs 1.27.
 
 #### Tools
 
